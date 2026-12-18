@@ -544,7 +544,8 @@ input[type="range"] { width: 100%; accent-color: var(--amber); height: 28px; }
   .cols-3 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .doors { grid-template-columns: 1fr; }
   .steps { grid-template-columns: 1fr; gap: 12px; }
-  .steps::before, .steps::after { left: 28px; right: auto; top: 28px; bottom: 28px; width: 1px; height: auto; }
+  /* le fil passe au centre des numéros : bord (1 px) + marge de la carte (22 px) + rayon du numéro (28 px) */
+  .steps::before, .steps::after { left: 50px; right: auto; top: 28px; bottom: 28px; width: 1px; height: auto; }
   .steps::after { transform: scaleY(0); transform-origin: top; background: linear-gradient(var(--amber), var(--amber-l)); }
   .steps.is-in::after { transform: scaleY(1); }
   .step { display: grid; grid-template-columns: 56px minmax(0, 1fr); gap: 0 20px; padding: 22px; }
