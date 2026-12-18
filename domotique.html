@@ -1,0 +1,404 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Domotique à Muret : éclairage, volets, chauffage pilotés | DomoticElec31</title>
+<meta name="description" content="Domotique à Muret : éclairage, volets, chauffage, alarme et portail pilotés depuis un interrupteur ou votre téléphone. Essayez la maison connectée en 3D, puis demandez votre devis.">
+<!-- <link rel="canonical" href="https://domoticelec31.fr/domotique.html"> : à ajouter une fois le nom de domaine réservé -->
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Domotique à Muret | DomoticElec31">
+<meta property="og:description" content="Éclairage, volets, chauffage, alarme et portail pilotés, en neuf comme en rénovation. Une maison connectée à essayer en 3D.">
+<meta property="og:image" content="share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#110e0b">
+<link rel="icon" href="favicon.ico" sizes="48x48">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
+<link rel="preload" href="fonts/sora-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/manrope-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="site.css">
+<script>document.documentElement.classList.add('js')</script>
+<!-- three.js 0.160 est hébergé sur le site (dossier vendor/three) : la maison 3D ne dépend d'aucun service extérieur -->
+<script type="importmap">{ "imports": { "three": "./vendor/three/build/three.module.min.js", "three/addons/": "./vendor/three/examples/jsm/" } }</script>
+<link rel="modulepreload" href="vendor/three/build/three.module.min.js">
+</head>
+<body>
+<a class="skip" href="#contenu">Aller au contenu</a>
+<div class="halo" aria-hidden="true"></div>
+
+<header class="site-header">
+  <div class="wrap site-header__in">
+    <a class="brand" href="index.html" aria-label="DomoticElec31, accueil"><img src="logo/final/logo-horizontal-nuit.svg" alt="DomoticElec31" width="226" height="38"></a>
+    <nav class="nav" aria-label="Menu principal">
+      <a href="index.html">Accueil</a>
+      <a href="electricite.html">Électricité</a>
+      <a href="domotique.html" aria-current="page">Domotique</a>
+      <a href="#devis">Contact</a>
+    </nav>
+    <div class="header-cta">
+      <a class="btn btn--line btn--sm btn--plain" href="tel:+33689519874"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>06 89 51 98 74</a>
+      <a class="btn btn--accent btn--sm" href="#devis">Demander un devis<span class="round"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></span></a>
+    </div>
+    <button class="round-btn menu-btn" type="button" aria-expanded="false" aria-controls="menu" aria-label="Ouvrir le menu">
+      <svg class="ic open" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h16"/><path d="M4 15h16"/></svg>
+      <svg class="ic close" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+    </button>
+  </div>
+</header>
+<div class="menu" id="menu" hidden>
+  <nav aria-label="Menu principal">
+    <a href="index.html">Accueil</a>
+    <a href="electricite.html">Électricité</a>
+    <a href="domotique.html" aria-current="page">Domotique</a>
+    <a href="#devis">Contact et devis</a>
+  </nav>
+  <a class="btn btn--glass" href="tel:+33689519874">Appeler le 06 89 51 98 74</a>
+  <a class="btn btn--glass" href="mailto:stephane.tauvel@sfr.fr">stephane.tauvel@sfr.fr</a>
+</div>
+
+<main id="contenu">
+  <section class="hero hero--domo" aria-labelledby="hero-h">
+    <div class="wrap hero__grid">
+      <div>
+        <p class="eyebrow" data-reveal>Domotique à Muret et alentours</p>
+        <h1 class="h1 grad" id="hero-h" data-reveal style="--d:.08s">Votre maison connectée, à essayer en 3D.</h1>
+      </div>
+      <div>
+        <p class="lead" data-reveal style="--d:.16s">Éclairage, volets, chauffage, alarme et portail commandés depuis un interrupteur ou votre téléphone, en neuf comme en rénovation. Faites tourner la maison, touchez un volet, lancez un scénario.</p>
+        <div class="btn-row" data-reveal style="--d:.24s; margin-top: 26px">
+          <a class="btn btn--accent" href="#devis">Parler de mon projet<span class="round"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></span></a>
+          <a class="btn btn--glass btn--plain" href="#scenarios">Voir les scénarios</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- la maison 3D : la vue (scénarios, jour et nuit, commandes posées sur la maison) et le tableau de bord à côté.
+       La molette fait défiler la page ; Ctrl + molette zoome. Sur téléphone, glisser de côté fait tourner la maison,
+       glisser vers le haut ou le bas fait défiler la page. -->
+  <section class="section section--tight" id="maison" aria-labelledby="maison-h" style="padding-top: 0">
+    <div class="wrap">
+      <h2 class="sr-only" id="maison-h">La maison connectée en 3D</h2>
+      <div class="m3d" data-m3d data-reveal style="--d:.3s">
+        <div class="m3d__view" id="m3d-view">
+          <div class="hud" aria-label="Commandes posées sur la maison"></div>
+          <p class="m3d__fallback" data-m3d-wait>Chargement de la maison en 3D…</p>
+          <div class="m3d__top">
+            <div class="m3d__scenes" role="group" aria-label="Scénarios">
+              <button type="button" data-scene="bonjour"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2v8"/><path d="m4.93 10.93 1.41 1.41"/><path d="M2 18h2"/><path d="M20 18h2"/><path d="m19.07 10.93-1.41 1.41"/><path d="M22 22H2"/><path d="m8 6 4-4 4 4"/><path d="M16 18a4 4 0 0 0-8 0"/></svg>Bonjour</button>
+              <button type="button" data-scene="jepars"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><path d="m16 17 5-5-5-5"/><path d="M21 12H9"/></svg>Je pars</button>
+              <button type="button" data-scene="bonsoir"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 10V2"/><path d="m4.93 10.93 1.41 1.41"/><path d="M2 18h2"/><path d="M20 18h2"/><path d="m19.07 10.93-1.41 1.41"/><path d="M22 22H2"/><path d="m16 6-4 4-4-4"/><path d="M16 18a4 4 0 0 0-8 0"/></svg>Bonsoir</button>
+              <button type="button" data-scene="nuit"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 4v16"/><path d="M2 8h18a2 2 0 0 1 2 2v10"/><path d="M2 17h20"/><path d="M6 8v9"/></svg>Bonne nuit</button>
+            </div>
+            <div class="seg" role="group" aria-label="Moment de la journée">
+              <button type="button" data-mode="jour" aria-pressed="true" aria-label="Jour"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg><span class="lbl">Jour</span></button>
+              <button type="button" data-mode="nuit" aria-pressed="false" aria-label="Nuit"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg><span class="lbl">Nuit</span></button>
+            </div>
+          </div>
+          <p class="m3d__hint"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12a9 9 0 1 1-3-6.7L21 8"/><path d="M21 3v5h-5"/></svg><span data-hint-text>Faites glisser pour tourner autour de la maison</span></p>
+          <div class="caption" role="status" aria-live="polite"></div>
+          <div class="m3d__zoom" aria-hidden="true"><span data-zoom-text>Pour zoomer : Ctrl + molette</span></div>
+          <div class="m3d__bar">
+            <div class="m3d__cats" role="group" aria-label="Afficher les commandes">
+              <button type="button" data-cat="all" aria-pressed="true">Tout</button>
+              <button type="button" data-cat="lum" aria-pressed="false">Lumières</button>
+              <button type="button" data-cat="vol" aria-pressed="false">Volets</button>
+              <button type="button" data-cat="chauf" aria-pressed="false">Chauffage</button>
+              <button type="button" data-cat="ext" aria-pressed="false">Extérieur</button>
+            </div>
+            <span class="spacer"></span>
+            <button type="button" class="tbtn" id="m3d-cine" aria-pressed="true" title="La caméra s'approche de chaque élément quand vous le touchez"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.2 6 3 11l-.9-2.4c-.3-1.1.3-2.2 1.3-2.5l13.5-4c1.1-.3 2.2.3 2.5 1.3Z"/><path d="m6.2 5.3 3.1 3.9"/><path d="m12.4 3.4 3.1 4"/><path d="M3 11h18v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2Z"/></svg><span class="lbl">Cinématique</span></button>
+            <button type="button" class="tbtn" id="m3d-inside" aria-pressed="false" aria-label="Voir l'intérieur"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"/><path d="M3 10a2 2 0 0 1 .709-1.528l7-5.999a2 2 0 0 1 2.582 0l7 5.999A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg><span class="lbl">Voir l'intérieur</span></button>
+            <button type="button" class="tbtn" id="m3d-reset" aria-label="Revenir à la vue de départ"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/></svg></button>
+          </div>
+        </div>
+
+        <aside class="m3d__panel" aria-label="Tableau de bord de la maison">
+          <div class="ptop">
+            <h3>Ma maison</h3>
+            <p class="small muted" style="margin: 6px 0 0">Touchez un volet, une lumière, le garage ou le portail, ou lancez un scénario en haut de la maison.</p>
+          </div>
+          <div class="stats" aria-live="polite">
+            <div class="stat"><span>Lumières allumées</span><b data-stat="lights">0</b></div>
+            <div class="stat"><span>Volets ouverts</span><b data-stat="volets">7 / 7</b></div>
+            <div class="stat"><span>Chauffage</span><b data-stat="heat">Confort</b></div>
+            <div class="stat"><span>Alarme</span><b data-stat="alarm">Coupée</b></div>
+          </div>
+          <div class="rows">
+            <div class="row"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h18"/><path d="M20 7H8"/><path d="M20 11H8"/><path d="M10 19h10"/><path d="M8 15h12"/><path d="M4 3v14"/><circle cx="4" cy="19" r="2"/></svg><span>Tous les volets</span><button type="button" class="mini" data-all="volets-open">Ouvrir</button><button type="button" class="mini" data-all="volets-close">Fermer</button></div>
+            <div class="row"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5"/><path d="M9 18h6"/><path d="M10 22h4"/></svg><span>Toutes les lumières</span><button type="button" class="mini" data-all="lights-off">Tout éteindre</button></div>
+            <div class="row"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></svg><span>Alarme</span><button type="button" class="toggle" data-tog="alarm" aria-pressed="false" aria-label="Alarme"></button></div>
+            <div class="row"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3 2 5v15c0 .6.4 1 1 1h2c.6 0 1-.4 1-1V5Z"/><path d="M6 8h4"/><path d="M6 18h4"/><path d="m12 3-2 2v15c0 .6.4 1 1 1h2c.6 0 1-.4 1-1V5Z"/><path d="M14 8h4"/><path d="M14 18h4"/><path d="m20 3-2 2v15c0 .6.4 1 1 1h2c.6 0 1-.4 1-1V5Z"/></svg><span>Portail</span><em data-state="gate">Fermé</em><button type="button" class="toggle" data-tog="gate" aria-pressed="false" aria-label="Portail"></button></div>
+            <div class="row"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 21V10a1 1 0 0 0-1-1H7a1 1 0 0 0-1 1v11"/><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V8a2 2 0 0 1 1.132-1.803l7.95-3.974a2 2 0 0 1 1.837 0l7.95 3.974A2 2 0 0 1 22 8z"/><path d="M6 13h12"/><path d="M6 17h12"/></svg><span>Porte du garage</span><em data-state="garage">Fermée</em><button type="button" class="toggle" data-tog="garage" aria-pressed="false" aria-label="Porte du garage"></button></div>
+            <div class="row"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="m16 13 5.223 3.482a.5.5 0 0 0 .777-.416V7.87a.5.5 0 0 0-.752-.432L16 10.5"/><rect x="2" y="6" width="14" height="12" rx="2"/></svg><span>Caméra de l'allée</span><button type="button" class="toggle" data-tog="camera" aria-pressed="true" aria-label="Caméra de l'allée"></button></div>
+          </div>
+          <div>
+            <p class="h6">Dernières actions</p>
+            <ol class="log" aria-live="polite"></ol>
+          </div>
+          <div class="m3d__cta"><span>Envie de la même chose chez vous&nbsp;?</span><a class="btn btn--accent btn--sm btn--plain" href="#devis">Demander un devis</a></div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- les équipements -->
+  <section class="section" id="automatiser" aria-labelledby="automatiser-h">
+    <div class="wrap">
+      <div class="head head--split">
+        <div>
+          <p class="eyebrow" data-reveal>Ce que l'on peut piloter</p>
+          <h2 class="h2" id="automatiser-h" data-reveal>6 équipements à piloter</h2>
+        </div>
+        <p class="lead" data-reveal>Chacun se commande seul ou dans un scénario, depuis la même application.</p>
+      </div>
+      <div class="grid cols-3">
+        <article class="card eq" data-reveal>
+          <span class="ic-tile"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5"/><path d="M9 18h6"/><path d="M10 22h4"/></svg></span>
+          <h3 class="h3">Éclairage</h3>
+          <p>Allumer, éteindre et régler l'intensité pièce par pièce.</p>
+          <div class="eq__screen"><div class="eq__state"><span>Salon · <b>70&nbsp;%</b></span><span class="toggle" aria-hidden="true" data-on></span></div></div>
+        </article>
+        <article class="card eq" data-reveal style="--d:.06s">
+          <span class="ic-tile"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h18"/><path d="M20 7H8"/><path d="M20 11H8"/><path d="M10 19h10"/><path d="M8 15h12"/><path d="M4 3v14"/><circle cx="4" cy="19" r="2"/></svg></span>
+          <h3 class="h3">Volets et stores</h3>
+          <p>Ouverts au lever du jour, fermés à la nuit, ou d'un seul bouton.</p>
+          <div class="eq__screen"><div class="eq__state"><span>Tous les volets · <b>fermeture à 21&nbsp;h</b></span><span class="toggle" aria-hidden="true" data-on></span></div></div>
+        </article>
+        <article class="card eq" data-reveal style="--d:.12s">
+          <span class="ic-tile"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4v10.54a4 4 0 1 1-4 0V4a2 2 0 0 1 4 0Z"/></svg></span>
+          <h3 class="h3">Chauffage</h3>
+          <p>Une température par pièce et par heure, plus basse quand vous partez.</p>
+          <div class="eq__screen"><div class="eq__state"><span>Chambre · <b>18&nbsp;°C la nuit</b></span><span class="toggle" aria-hidden="true" data-on></span></div></div>
+        </article>
+        <article class="card eq" data-reveal>
+          <span class="ic-tile"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M9 7h6"/><path d="M9 17h6"/></svg></span>
+          <h3 class="h3">Interrupteurs sans fil</h3>
+          <p>Posés où vous voulez, sans saignée dans les murs.</p>
+          <div class="eq__screen"><div class="eq__state"><span>Bouton de l'entrée · <b>« Je pars »</b></span><span class="toggle" aria-hidden="true" data-on></span></div></div>
+        </article>
+        <article class="card eq" data-reveal style="--d:.06s">
+          <span class="ic-tile"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3 2 5v15c0 .6.4 1 1 1h2c.6 0 1-.4 1-1V5Z"/><path d="M6 8h4"/><path d="M6 18h4"/><path d="m12 3-2 2v15c0 .6.4 1 1 1h2c.6 0 1-.4 1-1V5Z"/><path d="M14 8h4"/><path d="M14 18h4"/><path d="m20 3-2 2v15c0 .6.4 1 1 1h2c.6 0 1-.4 1-1V5Z"/></svg></span>
+          <h3 class="h3">Extérieur et portail</h3>
+          <p>Jardin, portail et porte de garage commandés depuis la voiture.</p>
+          <div class="eq__screen"><div class="eq__state"><span>Portail · <b>fermé</b></span><span class="toggle" aria-hidden="true"></span></div></div>
+        </article>
+        <article class="card eq" data-reveal style="--d:.12s">
+          <span class="ic-tile"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M12 18h.01"/></svg></span>
+          <h3 class="h3">Pilotage à distance</h3>
+          <p>Tout se règle depuis le téléphone, chez vous ou en déplacement.</p>
+          <div class="eq__screen"><div class="eq__state"><span>Alarme · <b>activée</b></span><span class="toggle" aria-hidden="true" data-on></span></div></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- la centrale, au milieu de ses équipements -->
+  <section class="section" id="centrale" aria-labelledby="centrale-h">
+    <div class="wrap split">
+      <div>
+        <p class="eyebrow" data-reveal>La centrale</p>
+        <h2 class="h2" id="centrale-h" data-reveal>Une centrale domotique pour toute la maison</h2>
+        <p class="lead" data-reveal>Chaque équipement est relié à la même centrale. Elle lance les scénarios et vous prévient sur votre téléphone si l'alarme se déclenche.</p>
+        <ul class="promises" data-reveal>
+          <li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10a2 2 0 0 1 .709-1.528l7-5.999a2 2 0 0 1 2.582 0l7 5.999A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg><div><strong>En neuf</strong><span>La centrale et les commandes sont prévues dès le plan électrique.</span></div></li>
+          <li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg><div><strong>En rénovation</strong><span>Des modules sans fil se posent derrière les interrupteurs et les volets existants.</span></div></li>
+          <li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14"/><path d="M5 12h14"/></svg><div><strong>Pièce par pièce</strong><span>On commence par l'éclairage ou les volets, on ajoute le reste plus tard.</span></div></li>
+        </ul>
+      </div>
+      <div class="hub" data-reveal role="img" aria-label="La centrale relie l'éclairage, les volets, le chauffage, l'alarme, le portail et votre téléphone.">
+        <svg viewBox="0 0 500 500" aria-hidden="true">
+          <circle class="ring" cx="250" cy="250" r="200"/>
+          <g class="spokes">
+            <line class="spoke" x1="250" y1="165" x2="250" y2="82"/>
+            <line class="spoke" x1="323.6" y1="207.5" x2="395.5" y2="166"/>
+            <line class="spoke" x1="323.6" y1="292.5" x2="395.5" y2="334"/>
+            <line class="spoke" x1="250" y1="335" x2="250" y2="418"/>
+            <line class="spoke" x1="176.4" y1="292.5" x2="104.5" y2="334"/>
+            <line class="spoke" x1="176.4" y1="207.5" x2="104.5" y2="166"/>
+          </g>
+          <g>
+            <line class="pulse" x1="250" y1="165" x2="250" y2="82"/>
+            <line class="pulse" x1="323.6" y1="207.5" x2="395.5" y2="166" style="animation-delay: -.4s"/>
+            <line class="pulse" x1="323.6" y1="292.5" x2="395.5" y2="334" style="animation-delay: -.8s"/>
+            <line class="pulse" x1="250" y1="335" x2="250" y2="418" style="animation-delay: -1.2s"/>
+            <line class="pulse" x1="176.4" y1="292.5" x2="104.5" y2="334" style="animation-delay: -1.6s"/>
+            <line class="pulse" x1="176.4" y1="207.5" x2="104.5" y2="166" style="animation-delay: -2s"/>
+          </g>
+        </svg>
+        <div class="hub__core"><div><img src="logo/final/symbole-nuit.svg" alt="" width="64" height="64"><strong>Centrale</strong></div></div>
+        <div class="hub__node" style="left: 50%; top: 10%"><span class="ic-tile"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5"/><path d="M9 18h6"/><path d="M10 22h4"/></svg></span>Éclairage</div>
+        <div class="hub__node" style="left: 84.6%; top: 30%"><span class="ic-tile"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h18"/><path d="M20 7H8"/><path d="M20 11H8"/><path d="M10 19h10"/><path d="M8 15h12"/><path d="M4 3v14"/><circle cx="4" cy="19" r="2"/></svg></span>Volets</div>
+        <div class="hub__node" style="left: 84.6%; top: 70%"><span class="ic-tile"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4v10.54a4 4 0 1 1-4 0V4a2 2 0 0 1 4 0Z"/></svg></span>Chauffage</div>
+        <div class="hub__node" style="left: 50%; top: 90%"><span class="ic-tile"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></svg></span>Alarme</div>
+        <div class="hub__node" style="left: 15.4%; top: 70%"><span class="ic-tile"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3 2 5v15c0 .6.4 1 1 1h2c.6 0 1-.4 1-1V5Z"/><path d="M6 8h4"/><path d="M6 18h4"/><path d="m12 3-2 2v15c0 .6.4 1 1 1h2c.6 0 1-.4 1-1V5Z"/><path d="M14 8h4"/><path d="M14 18h4"/><path d="m20 3-2 2v15c0 .6.4 1 1 1h2c.6 0 1-.4 1-1V5Z"/></svg></span>Portail</div>
+        <div class="hub__node" style="left: 15.4%; top: 30%"><span class="ic-tile"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M12 18h.01"/></svg></span>Téléphone</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- les scénarios : chacun se joue dans la maison 3D -->
+  <section class="section" id="scenarios" aria-labelledby="scenarios-h">
+    <div class="wrap">
+      <div class="head head--split">
+        <div>
+          <p class="eyebrow" data-reveal>Scénarios</p>
+          <h2 class="h2" id="scenarios-h" data-reveal>4 scénarios pour une journée</h2>
+        </div>
+        <p class="lead" data-reveal>Des exemples à régler avec vous à la mise en service, puis à changer quand vous voulez. Touchez «&nbsp;Voir en 3D&nbsp;» pour les jouer dans la maison.</p>
+      </div>
+      <div class="grid cols-4">
+        <article class="scene-card" data-reveal>
+          <img src="assets/img/u-salon-baies-800.webp" width="800" height="450" alt="Un séjour lumineux aux grandes baies vitrées" loading="lazy" decoding="async">
+          <span class="ic-tile"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2v8"/><path d="m4.93 10.93 1.41 1.41"/><path d="M2 18h2"/><path d="M20 18h2"/><path d="m19.07 10.93-1.41 1.41"/><path d="M22 22H2"/><path d="m8 6 4-4 4 4"/><path d="M16 18a4 4 0 0 0-8 0"/></svg></span>
+          <h3 class="h3">Bonjour</h3>
+          <p>Les volets s'ouvrent, les lumières de la nuit s'éteignent, le chauffage repasse en confort et l'alarme se coupe.</p>
+          <a class="btn btn--glass btn--sm btn--plain" href="#maison" data-play-scene="bonjour">Voir en 3D</a>
+        </article>
+        <article class="scene-card" data-reveal style="--d:.06s">
+          <img src="assets/img/u-commande-murale-800.webp" width="800" height="534" alt="Un doigt touche une commande murale à écran" loading="lazy" decoding="async">
+          <span class="ic-tile"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><path d="m16 17 5-5-5-5"/><path d="M21 12H9"/></svg></span>
+          <h3 class="h3">Je pars</h3>
+          <p>Un bouton près de la porte éteint tout, baisse le chauffage, ferme les volets, le garage et le portail, et active l'alarme.</p>
+          <a class="btn btn--glass btn--sm btn--plain" href="#maison" data-play-scene="jepars">Voir en 3D</a>
+        </article>
+        <article class="scene-card" data-reveal style="--d:.12s">
+          <img src="assets/img/u-salon-soir-800.webp" width="800" height="534" alt="Un salon éclairé le soir par des lampes chaudes" loading="lazy" decoding="async">
+          <span class="ic-tile"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 10V2"/><path d="m4.93 10.93 1.41 1.41"/><path d="M2 18h2"/><path d="M20 18h2"/><path d="m19.07 10.93-1.41 1.41"/><path d="M22 22H2"/><path d="m16 6-4 4-4-4"/><path d="M16 18a4 4 0 0 0-8 0"/></svg></span>
+          <h3 class="h3">Bonsoir</h3>
+          <p>À la tombée de la nuit, les volets descendent, le jardin s'éclaire, puis le salon, la cuisine et l'entrée.</p>
+          <a class="btn btn--glass btn--sm btn--plain" href="#maison" data-play-scene="bonsoir">Voir en 3D</a>
+        </article>
+        <article class="scene-card" data-reveal style="--d:.18s">
+          <img src="assets/img/u-lampe-800.webp" width="800" height="1200" alt="Une lampe diffuse une lumière chaude sur un mur sombre" loading="lazy" decoding="async" style="object-position: 50% 30%">
+          <span class="ic-tile"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 4v16"/><path d="M2 8h18a2 2 0 0 1 2 2v10"/><path d="M2 17h20"/><path d="M6 8v9"/></svg></span>
+          <h3 class="h3">Bonne nuit</h3>
+          <p>Tout s'éteint, le chauffage passe à 18&nbsp;°C, les volets, le garage et le portail se ferment, l'alarme veille.</p>
+          <a class="btn btn--glass btn--sm btn--plain" href="#maison" data-play-scene="nuit">Voir en 3D</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- questions fréquentes -->
+  <section class="section" id="questions" aria-labelledby="questions-h">
+    <div class="wrap split split--top">
+      <div>
+        <p class="eyebrow" data-reveal>Questions</p>
+        <h2 class="h2" id="questions-h" data-reveal>Questions sur la domotique</h2>
+        <p class="lead" data-reveal>Une autre question&nbsp;? Appelez le <a class="link" href="tel:+33689519874">06&nbsp;89&nbsp;51&nbsp;98&nbsp;74</a>.</p>
+      </div>
+      <div class="faq" data-reveal>
+        <details open><summary>Faut-il refaire l'électricité avant la domotique&nbsp;?</summary><p>Pas forcément. Je vérifie le tableau à la visite&nbsp;; beaucoup de modules sans fil se posent sur l'installation existante.</p></details>
+        <details><summary>Peut-on commencer la domotique par une pièce&nbsp;?</summary><p>Oui. La centrale accepte de nouveaux équipements&nbsp;: vous ajoutez le chauffage ou l'alarme quand vous voulez.</p></details>
+        <details><summary>Qui règle les scénarios&nbsp;?</summary><p>Je les règle avec vous à la mise en service, puis vous les modifiez depuis l'application.</p></details>
+        <details><summary>Combien coûte une installation domotique&nbsp;?</summary><p>Cela dépend du nombre de pièces et d'équipements. Après la visite, je vous remets un devis écrit et détaillé&nbsp;: le prix est annoncé avant les travaux.</p></details>
+        <!-- À COMPLÉTER : citer les marques de domotique que tu installes, une fois confirmées -->
+        <details><summary>Quel matériel installez-vous&nbsp;?</summary><p>Du matériel de marques courantes, pour trouver des pièces facilement plus tard.</p></details>
+        <details><summary>Où intervenez-vous autour de Muret&nbsp;?</summary><p>À Muret et dans 14 communes autour, de Seysses à Portet-sur-Garonne et de Saint-Lys à Labarthe-sur-Lèze.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <!-- contact et demande de devis -->
+  <section class="section" id="devis" aria-labelledby="devis-h">
+    <div class="wrap split split--top">
+      <div>
+        <p class="eyebrow" data-reveal>Contact et devis</p>
+        <h2 class="h2" id="devis-h" data-reveal>Parler de mon projet domotique</h2>
+        <p class="lead" data-reveal>Dites-moi ce que vous aimeriez piloter. Je vous rappelle pour fixer une visite.</p>
+        <div class="contact-lines" data-reveal>
+          <a class="contact-line" href="tel:+33689519874"><span class="round"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></span><span><small>Téléphone</small><strong>06 89 51 98 74</strong></span></a>
+          <a class="contact-line" href="mailto:stephane.tauvel@sfr.fr"><span class="round"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg></span><span><small>E-mail</small><strong>stephane.tauvel@sfr.fr</strong></span></a>
+        </div>
+      </div>
+      <div class="form-card" data-reveal>
+        <!-- Netlify Forms : le même formulaire « devis » sur tout le site ; le champ « page » dit d'où vient la demande -->
+        <form class="form" name="devis" method="post" action="/" data-netlify="true" netlify-honeypot="bot-field" data-sent="Votre demande est bien envoyée. Je vous rappelle rapidement." novalidate>
+          <input type="hidden" name="form-name" value="devis">
+          <input type="hidden" name="page" value="domotique">
+          <p hidden><label>Ne pas remplir&nbsp;: <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
+          <div class="field"><label for="f-nom">Nom</label>
+            <input id="f-nom" name="nom" type="text" autocomplete="name" required aria-describedby="f-nom-err">
+            <p class="field__error" id="f-nom-err" hidden>Écrivez votre nom.</p></div>
+          <div class="field"><label for="f-tel">Téléphone</label>
+            <input id="f-tel" name="telephone" type="tel" autocomplete="tel" inputmode="tel" required aria-describedby="f-tel-err">
+            <p class="field__error" id="f-tel-err" hidden>Écrivez un numéro pour que je vous rappelle.</p></div>
+          <div class="field"><label for="f-mail">E-mail <span class="opt">(facultatif)</span></label>
+            <input id="f-mail" name="email" type="email" autocomplete="email" inputmode="email" aria-describedby="f-mail-err">
+            <p class="field__error" id="f-mail-err" hidden>Écrivez une adresse e-mail avec un @.</p></div>
+          <div class="field"><label for="f-commune">Commune</label>
+            <input id="f-commune" name="commune" type="text" autocomplete="address-level2" required aria-describedby="f-commune-err">
+            <p class="field__error" id="f-commune-err" hidden>Écrivez la commune des travaux.</p></div>
+          <fieldset class="choices full">
+            <legend class="legend">Votre maison</legend>
+            <div class="choices__list">
+              <label class="choice"><input type="radio" name="travaux" value="Domotique, maison neuve"><span>Maison neuve</span></label>
+              <label class="choice"><input type="radio" name="travaux" value="Domotique, maison existante" checked><span>Maison existante</span></label>
+              <label class="choice"><input type="radio" name="travaux" value="Domotique et électricité"><span>Domotique et électricité</span></label>
+            </div>
+          </fieldset>
+          <div class="field field--full"><label for="f-msg">Ce que vous aimeriez piloter</label>
+            <textarea id="f-msg" name="message" rows="4" required aria-describedby="f-msg-err" placeholder="Par exemple : les volets et le chauffage, avec un bouton « Je pars » près de la porte."></textarea>
+            <p class="field__error" id="f-msg-err" hidden>Décrivez votre projet en quelques mots.</p></div>
+          <div class="full">
+            <label class="consent"><input type="checkbox" name="consentement" value="oui" required aria-describedby="f-ok-err"><span>J'accepte que mes coordonnées servent à me recontacter pour ce devis (<a class="link" href="mentions-legales.html#donnees">données personnelles</a>).</span></label>
+            <p class="field__error" id="f-ok-err" hidden>Cochez la case pour que je puisse vous recontacter.</p>
+          </div>
+          <div class="form__foot full">
+            <button class="btn btn--accent" type="submit">Envoyer ma demande<span class="round"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></span></button>
+            <p class="form__status" data-status role="status" aria-live="polite"></p>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="cta-band" data-reveal>
+      <div>
+        <h2>Une maison qui se règle d'un geste.</h2>
+        <p>Appelez le 06&nbsp;89&nbsp;51&nbsp;98&nbsp;74 ou décrivez votre projet&nbsp;: je vous rappelle pour fixer une visite.</p>
+      </div>
+      <div class="btn-row">
+        <a class="btn btn--accent" href="#devis">Demander un devis<span class="round"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></span></a>
+        <a class="btn btn--glass btn--plain" href="electricite.html">Voir l'électricité</a>
+      </div>
+    </div>
+    <div class="foot-grid">
+      <div>
+        <img src="logo/final/logo-horizontal-nuit.svg" alt="DomoticElec31" width="238" height="40" loading="lazy">
+        <p>Électricien et domoticien à Muret&nbsp;: installations neuves et maisons connectées, pensées pour durer.</p>
+      </div>
+      <div><h3>Le site</h3><ul><li><a href="index.html">Accueil</a></li><li><a href="electricite.html">Électricité</a></li><li><a href="domotique.html">Domotique</a></li><li><a href="#devis">Demander un devis</a></li></ul></div>
+      <div><h3>Contact</h3><ul><li><a href="tel:+33689519874">06 89 51 98 74</a></li><li><a href="mailto:stephane.tauvel@sfr.fr">stephane.tauvel@sfr.fr</a></li></ul></div>
+      <div><h3>Zone</h3><ul><li>Muret et 14 communes autour</li><li>Haute-Garonne (31)</li></ul></div>
+    </div>
+    <div class="legal-line">
+      <span>© <span data-year>2026</span> DomoticElec31</span>
+      <nav aria-label="Informations légales"><a href="mentions-legales.html">Mentions légales</a><a href="mentions-legales.html#donnees">Données personnelles</a><a href="credits.html">Crédits</a></nav>
+    </div>
+  </div>
+</footer>
+
+<nav class="actionbar" aria-label="Actions rapides">
+  <a class="btn btn--glass btn--plain" href="tel:+33689519874">Appeler</a>
+  <a class="btn btn--accent btn--plain" href="#devis">Demander un devis</a>
+</nav>
+
+<script>
+  // si la 3D ne s'est pas affichée au bout de 20 secondes (navigateur trop ancien, 3D coupée), on le dit simplement
+  setTimeout(function () {
+    var v = document.getElementById('m3d-view'), w = v && v.querySelector('[data-m3d-wait]');
+    if (w && !v.hasAttribute('data-ready')) w.textContent = "La maison en 3D ne s'affiche pas sur cet appareil. Les scénarios sont décrits plus bas sur la page.";
+  }, 20000);
+</script>
+<script type="module" src="js/site.js"></script>
+<script type="module" src="js/maison-3d.js"></script>
+</body>
+</html>
